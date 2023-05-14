@@ -1,0 +1,68 @@
+Introduction
+
+Managing human capital is critical for an organization to beat the competition and perform effectively. Employee motivation goes hand in hand with productivity and success. If a company wants to succeed, it needs to make sure that their employees are satisfied, sufficiently challenged, and contributing to the bottom line. Logically, companies should put up more money in human recourses and concentrate on treating and motivating them. On the opposite, there predominate redundancies, layoffs and ruining of healthy atmosphere and corporate cultures which have been built for many years. Due to massive layoffs and increased workload, working under pressure makes people nervous, stressful, insecure and fearful. What will he if I fail? What will be if I lose a job? On the other hand, many theorists claim that fear is one of the motivating factors which help to increase productivity and withstand the pressure. However, constant pressure of avoidance of failures in the workplace - of prevention of losing one’s job and staying strong in order to survive crisis conditions, leads to work stress. The terms “work pressure” and “work stress” are still used interchangeably. Work pressure and stress can lead to deterioration in the way employees work or even result in their becoming sick. That can have an impact on the atmosphere in the workplace, the quality of the work produced, and so on.
+The causes of work pressure and stress may lie in the work itself, in the employee’s private circumstances, or in a combination of both. Whatever the reason, the problem affects employee performance. In many cases, the solution lies in a package of measures targeting both the company and the individual.
+
+Content of the case
+
+It was close to the beginning of March 2009, and members of the Financial Markets Department in one of the largest banks in the Baltic region were waiting with anticipation for the results of the previous year. Just a year ago, all ten of them had received generous monetary rewards for their good performance and similar outcomes were expected for the current year. Although everyone was well aware of how much the overall situation had changed across Estonia and the unfavorable economic conditions that organizations were having to cope with, people still expected to hear good news about their own performance and future. Nobody actually believed that the unemployment rate, which had rocketed from
+ 
+
+4% to 13.5% within a single year, could endanger their own working conditions. They knew that other banks had some problems with the yearly bonus payments because of the economic downturn, but hoped that their hard work would be rewarded. When the results for the previous year were announced, people felt relieved: sales had grown and net profit had increased even more than a year ago. Remarkable bonuses were paid according to each dealer’s sales, and people began  to feel more secure. The head of the department, Paul, publicly praised the employees and held coaching sessions with each subordinate face-to-face. People felt motivated by the idea of receiving a monetary award again in March 2010, and members of the department set new aims and were ready to work
+even harder than before. This also meant that their monthly reports had to show continuously good results throughout the coming year.
+
+Within a month, the overall situation in the banking sector worsened and potential lay-offs in banks became more probable than ever before, creating a feeling of insecurity and adding pressure to produce good results. This was escalated when, on 1 April (April Fool’s Day), a joke circulated that 10% of the staff in the bank would be made redundant within 2 weeks. Although there was no official information, people felt worried and unconfident and the working environment became uneasy and very stressful. Soon it became obvious that the loan and leasing departments had suffered significant losses due to the specificity of the market
+and the crisis circumstances, and had severe problems with liquidity; therefore, it seemed that redundancies in the bank were becoming increasingly likely. Not hearing any official announcement and not knowing what to expect next, Paul started to feel strong pressure. He was afraid of losing his team of highly capable, motivated, well educated trained people. All he could do was to calm his team by reminding them of their great results and the likelihood that, due to these, no redundancies would be made in their department.
+
+It was clear that the pressure influenced everyone in the department. Many people became more stressed, quiet, cautious and even suspicious. Moreover, they stopped taking the initiative and being independent and creative in normal problem-solving and decision-making. Members of the department were afraid of doing something wrong and being punished for that through lay-offs. The previously open, supportive environment disappeared and this all had a direct impact on the performance of the department as a whole.
+
+Paul saw that this pressure had a strong adverse affect on everybody, and that people no longer dared to take advantage of the usual shortened working days that they traditionally had enjoyed. Over the years he had been proud of the strong organizational culture and successful motivational policy of his department, where people were highly motivated by having a prestigious and respected job in a
+ 
+
+successful bank, were able to get remarkable monetary rewards and bonuses, and had opportunities to grow and be promoted within good working conditions, all of which resulted in a healthy and positive working atmosphere and a feeling of belonging to a friendly, trusting and supporting team. Unfortunately, this was being ruined and pressure, stress, insecurity and distrust were starting to prevail.
+
+Paul knew that three younger department members were attending classes at the university in the evenings, and that one chief dealer, Anna, had two children she had to raise alone, while taking care of her retired mother. Paul was certain they all needed more time, but saw that instead of trusting other members, everyone was struggling alone, fighting tiredness and exhaustion.
+
+On 23 April, there was a meeting of the bank’s board of directors where an official announcement about restructuring and redundancies was made. Fortunately, Paul’s department was not affected and he delivered the good news to his people without delay. He encouraged everybody, emphasizing that there was no need to worry and that no lay-offs would be made in their department. In addition, he said that they were moving in the right direction and had had great results — they had earned more profit than before and that the directors were satisfied with their performance.
+
+This gave the department some new breathing space. Feeling safer about their jobs, people became friendlier, started to communicate with each other again, and they were even ready to share their feelings and thoughts about the situation.
+
+Anna expressed her worries, saying:
+
+“If I do not have a job tomorrow, I will not be able to pay for my house, car, children‘s school, etc. These problems have a significant impact on my life at home and in the workplace. I am not safe, I feel exhausted, tired and vulnerable.
+I am afraid of making mistakes at work, because then 1 can be punished and I can lose my job. If I do make any mistakes, I am stressed all day and this demotivates
+me because I feel scared of doing something else wrong. I think I’ve became more diffident and reserved. 1 do not want to participate in any conflicts
+or problems.”
+
+Almost all the employees had bank loans, leased cars, university tuition to pay each month, and had to take care of other family members, and thus, they all expressed quite similar thoughts and worries about coping and supporting their families — ail except the two youngest team members, Sanna and Erik, who were single and more confident than the others.
+ 
+
+The Equity Dealer, Sanna, said:
+
+“Despite the fact that I am sure it would not be me who could be made redundant, I often realize the risk. My emotions are not positive in this situation, but I am stimulated by this risk to become more careful. I am trying to do my best in order to avoid errors, to be punctual. I try to work harder and to show the results that indicate I am good at my work. I want to be an invaluable and useful employee for my organization. Technically, I can be made redundant, but I am young, ambitious, I know foreign languages, I have an excellent education and I develop myself all the time. Moreover, I have completed so many in
+service courses to update my qualifications. The organization has invested a lot of money in my training and it would not be advantageous to make me redundant now. I can be a useful employee.”
+
+The young foreign exchange dealer, Erik, had a much more positive view of the whole situation:
+
+“In Chinese, “crisis” means new opportunities. Just look around: you are fired today, it could be a new opportunity for you to get a better job with greater potential. These difficulties give us the opportunity to move, to develop, to grow. When we are happy, we are not in need of anything, we just relax and do nothing because the conditions are appropriate and we do not want to change anything. When we are inconvenienced, we try to change things and make our lives better.”
+
+On 1 May 2009, the data for April’s results were published, showing that sales and net profit had stopped growing and even slightly dropped. The market analysis showed that April was as good for financial market operations as before, and it was difficult to say that the problem came from outside the department. Further analysis had revealed that the number of errors had increased 6.5 times since March, and that most of the errors were made at the beginning of the month. It became clear that the duration of calls had shortened while the number of calls remained the same; therefore, department members were given warnings and required to write papers and reports explaining the high rate of errors and promising to be more careful in the future.
+
+Despite this, during May people calmed down, they started to be friendlier with each other and the atmosphere became much better. Meanwhile, other departments were restructured and many employees were made redundant. This had an impact on the members of the department as well, but also made them feel more proud to be working for such a prestigious department, which needed them as specialists to
+ 
+
+continue boosting sales. Motivation grew; they felt valued, that they belonged to the organization, and their trust in Paul was high.
+
+The results for June 2009 showed very good achievements — even better than in May. However, pressure mounted again at the beginning of July 2009, when rumors started to go around that the bank expected further redundancies, extending to 15% of the bank’s employees, and that this time it could also affect the department. No official announcements were made, and Paul was not sure what to tell to his people. He hoped that, as the department was obliged to cut costs, they would cut working hours or salaries, without resorting to lay offs in his department. Despite his assurances, sales started to fail sharply, and the number of errors also increased significantly. People were afraid of the unknown; they wanted to know if they were going to be there the next working day. Insecurity and instability filed their minds.
+
+The situation for employees was worsened by the new Employment Contracts Act that came into force on 1 July 2009. The new act was not supposed to come into force before the beginning of the next year, but due to the rapid changes in the labor market and expected further decline, it had been decided to adopt it six months earlier despite opposition from trade unions and strong criticism from various institutions.
+
+This new act provided a more employer-friendly and flexible set of rules, giving employers much more freedom to reduce the wages of employees or cancel employment contracts due to unfavorable economic circumstances, including a decrease in contracts or clients. The new ECA followed the “flexicurity” principles and made it much easier to lay off employees, especially for economic reasons, which were very common during the recession period the whole country was struggling through.
+
+According to the new ECA §37(1), the employer was permitted to reduce the wages of the employees to the minimum wage established by the Government of the country for up to three months in any 12-month period. This was just 1/5 of the average wage in the banking sector, and certainly many times less than what people had been earning in the department.
+
+According to the new ECA §37(4) and §89, it was enough to inform the employee of reduced wages and terminated employment contracts for economic reasons by sending an e-mail or SMS, or just through the bulletin board, no less than 14 days m advance. The agreement of the employee was not required. The new law also significantly reduced the remuneration compensation for employers to the employee’s average monthly salary.
+ 
+
+
+Paul knew that he had to lay off some people and that the bank’s authorities had  also made it very clear that they would act as the new law permitted, without taking any additional and voluntary burdens when forcing employees to leave their jobs.  Paul felt stressed and frustrated. He had to make very tough decisions and somehow, at the same time, restore the positive working atmosphere of the department.
